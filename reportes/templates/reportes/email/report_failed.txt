@@ -1,0 +1,7 @@
+Hola {{ user_name|default:'usuario' }},
+
+Tu reporte "{{ report_name }}" falló.
+Error: {{ error }}
+
+--
+Este es un mensaje automático.

@@ -1,0 +1,8 @@
+Hola {{ user_name|default:'usuario' }},
+
+Tu reporte "{{ report_name }}" está listo.
+Descarga: {{ url }}
+Filas: {{ rows }}
+
+--
+Este es un mensaje automático.
